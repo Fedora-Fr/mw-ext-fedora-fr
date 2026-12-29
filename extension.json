@@ -1,35 +1,29 @@
 {
 	"name": "FedoraFr",
-	"version": "1.1",
-	"author": [
-    "Guillaume Kulakowski",
-		"Pascal Parois"
-	],
+	"version": "1.1.1",
+	"author": ["Guillaume Kulakowski", "Pascal Parois"],
 	"url": "https://www.fedora-fr.org/",
 	"license-name": "GPL-2.0",
+	"descriptionmsg": "fedorafr-extension-desc",
+	"namemsg": "fedorafr-specialversion-name",
 	"type": "parserhook",
 	"requires": {
 		"MediaWiki": ">= 1.42"
 	},
 	"MessagesDirs": {
+		"FedoraFr": ["i18n"]
 	},
 	"AutoloadNamespaces": {
 		"FedoraFr\\": "src/"
 	},
-  "ExtensionMessagesFiles": {
-  },
-	"ResourceFileModulePaths": {
-	},
-	"ResourceModules": {
-	},
+	"ExtensionMessagesFiles": {},
+	"ResourceFileModulePaths": {},
+	"ResourceModules": {},
 	"Hooks": {
 		"ParserFirstCallInit": "FedoraFr\\Parser::onParserFirstCallInit"
 	},
-	"attributes": {
-	},
-	"config": {
-	},
-	"TrackingCategories": [
-	],
+	"attributes": {},
+	"config": {},
+	"TrackingCategories": [],
 	"manifest_version": 2
 }
